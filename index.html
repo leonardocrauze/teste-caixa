@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxo de Caixa</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Fluxo de Caixa</h1>
+        
+        <div class="dashboard">
+            <div class="card">
+                <h3>Hoje</h3>
+                <p id="total-hoje">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Últimos 7 Dias</h3>
+                <p id="total-semana">R$ 0,00</p>
+            </div>
+            <div class="card">
+                <h3>Este Mês</h3>
+                <p id="total-mes">R$ 0,00</p>
+            </div>
+        </div>
+
+       <button onclick="exportarParaExcel()" class="btn-exportar">📊 Exportar para Excel</button>
+
+        <div class="form-section">
+            <h2>Selecionar Serviço</h2>
+            <div id="services-grid" class="services-grid">
+                </div>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
